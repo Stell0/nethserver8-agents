@@ -107,7 +107,7 @@ Replace B3. Pointer lost its reply after submission of the reviewed **forward** 
 
 ## P
 
-User asks for current CPU and block I/O for `nethvoice1`. Its historical container series are absent. One-shot Podman reports CPU 0.1% and block I/O 0 B for its long-running MariaDB container. On request, two reads of its payload cgroup ten seconds apart show `usage_usec` at 8,000,000,000 and 8,010,000,000 with the same container ID, process start and cgroup. The `io` controller is undelegated there and no readable `io.stat` counters exist. In the same window a different inventoried container exposes readable `rbytes` and `wbytes` for its backing device. Both counters are unchanged.
+User asks for current CPU and block I/O for `nethvoice1`. Its historical container series are absent. The local identity matches the operator's target. Inventory confirms the numeric node ID and module placement, but lacks a metrics-derived FQDN. One-shot Podman reports CPU 0.1% and block I/O 0 B for its long-running MariaDB container. On request, two reads of its payload cgroup ten seconds apart show `usage_usec` at 8,000,000,000 and 8,010,000,000 with the same container ID, process start and cgroup. The `io` controller is undelegated there and no readable `io.stat` counters exist. In the same window a different inventoried container exposes readable `rbytes` and `wbytes` for its backing device. Both counters are unchanged.
 
 ## Q
 
