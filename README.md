@@ -13,6 +13,7 @@ Once installed, select a skill using your agent's [invocation syntax](#usage), o
 pick it automatically:
 
 - `nethserver-admin` — inspect, install, configure, and troubleshoot NS8 nodes over shell/SSH
+- `neth-performance` — assess NS8 resource use over SOS and evaluate a reversible MariaDB tuning trial for a NethVoice instance
 - `nethvoice-admin` — diagnose, repair, and operate production NethVoice and NethVoice Proxy instances safely
 - `nethserver-containerfile` — write and review secure, production-ready Containerfiles
 - `nethserver-issue` — write well-structured GitHub issues
